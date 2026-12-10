@@ -3,7 +3,7 @@
  "package": "ochreml",
  "version": "1.0.0",
  "title": "مكتبة ochreml للغة APL",
- "description": "مكتبة ochreml للغة APL. كلمات عربية للغة APL تلف حزمة ochreml.",
+ "description": "تعلّم آلي سريع مبني بلغة Rust بأسماء عربية: التجميع والتحليل وخطوط المعالجة.",
  "entry": "ochreml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
